@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>GexLevels.Tests</RootNamespace>
+    <AssemblyName>GexLevels.Tests</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\GexLevels\GexModel.cs" Link="GexModel.cs" />
+    <Compile Include="..\GexLevels\GexClient.cs" Link="GexClient.cs" />
+    <Compile Include="..\GexLevels\GexStatus.cs" Link="GexStatus.cs" />
+    <Compile Include="..\GexLevels\GexLevelPicker.cs" Link="GexLevelPicker.cs" />
+    <Compile Include="..\GexLevels\GexProfile.cs" Link="GexProfile.cs" />
+    <None Include="fixtures\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
